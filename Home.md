@@ -1,0 +1,53 @@
+Welcome to the StrawberryFields wiki!
+# Strawberry-Project
+## Story of target
+Data analytics related to strawberry crowing.
+We get actual weather data, crops potential and amount of picked berries per day. 
+ 
+Prediction analytics software: predict amount of strawberries to be picked following few days. 
+Crops available for different purposes are dependent on many things. 
+We will consider following: 
+Weather data, daily minimum and maximum values from which we calculate thermal sum from. 
+- rule of thumb: there is a correlation between total crops for row per day and thermal sum. 
+- winter conditions: hard winter meaning less crops following summer. 
+Daily picking volume: how much is picked and from which rows. 
+- reduces volume for next days.
+- rule of thumb, row must rest 3 days before picked again. 
+- if picked more from row that is actual prediction, that might mean that less to pick later. 
+Age of the row
+- 1- year old row produces nothing. 2 years old produce lot less crops than 3 years old row. 
+
+Spoiling crops alert analytics: 
+next continuous 4 days rain will spoil the crops if, if crops ready when rain starts.
+mark the lines that need to be picked on rain start day. Lines that have rested 2 or more days need to be picked. 
+## High level business requirements
+When customer reserves time, we need to know if there is crops available. 
+we can suggest to customer possible picking times to reserve from. 
+we see parking space availability.
+We can show to customer where to pick from. 
+We can record picked harvest when customer comes to pay for us. 
+we can see picking report. 
+
+### tehcnical requirements
+Customer data must be anonyme.
+
+## Planning software, feature list.
+Making software possible to implement: more detailed features
+
+Test data generation
+* weather data generation
+* crops data generation
+* picking volume generation. 
+
+Per per day crops prediction. 
+* calculate total crops / lines. 
+* Predicting given days crops: use the curve. 
+* predicting given days crops by calculating how much of the given day has been sold already.  
+
+Data inflow
+* Customers reservation data
+* past harvesting data per row. 
+* knowledge on partial harvesting, only part of row picked. 
+* weatherdata 
+
+Possibility to upload strawberry crop data of last season and get back estimation formula for next year. 

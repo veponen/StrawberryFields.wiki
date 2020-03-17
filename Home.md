@@ -1,7 +1,7 @@
 Welcome to the StrawberryFields wiki!
 # Strawberry-Project
 ## Story of target
-Data analytics related to strawberry crowing.
+Data analytics related to strawberry growing.
 We get actual weather data, crops potential and amount of picked berries per day. 
  
 Prediction analytics software: predict amount of strawberries to be picked following few days. 

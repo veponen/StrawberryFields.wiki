@@ -35,9 +35,9 @@ Customer data must be anonyme.
 Making software possible to implement: more detailed features
 
 Test data generation
-* weather data generation
-* crops data generation
-* picking volume generation. 
+* [[weather data generation]]
+* [[crops data generation]]
+* [[picking volume generation]]
 
 Per per day crops prediction. 
 * calculate total crops / lines. 
@@ -45,7 +45,7 @@ Per per day crops prediction.
 * predicting given days crops by calculating how much of the given day has been sold already.  
 
 Data inflow
-* Customers reservation data
+* [[Customers reservation data]]
 * past harvesting data per row. 
 * knowledge on partial harvesting, only part of row picked. 
 * weatherdata 

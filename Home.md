@@ -30,14 +30,15 @@ we can see picking report.
 
 ### tehcnical requirements
 Customer data must be anonyme.
-
-## Planning software, feature list.
+## organization
+Student groups or pairs doing development with some elementary courses related to programming. 
+## Product backlog (Planning software, feature list, requirements list, user story headlines.)
 Making software possible to implement: more detailed features
 
-Test data generation
-* [[weather data generation]]
-* [[crops data generation]]
-* [[picking volume generation]]
+Test data generation 
+* [[weather data generation]]. Group 1 responsibility
+* [[crops data generation]] group 3 responsibility
+* [[picking volume generation]] Group 2 responsibility
 
 Per per day crops prediction. 
 * calculate total crops / lines. 
@@ -45,8 +46,8 @@ Per per day crops prediction.
 * predicting given days crops by calculating how much of the given day has been sold already.  
 
 Data inflow
-* [[Customers reservation data]]
-* past harvesting data per row. 
+* [[Customers reservation data]] group 4 responsibility
+* [[past harvesting data per row]] group 5 responsibility 
 * knowledge on partial harvesting, only part of row picked. 
 * weatherdata 
 

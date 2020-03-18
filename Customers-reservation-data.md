@@ -1,0 +1,1 @@
+This user story is mostly in "[[customer reserves picking time]]" page.

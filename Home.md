@@ -21,7 +21,7 @@ Spoiling crops alert analytics:
 next continuous 4 days rain will spoil the crops if, if crops ready when rain starts.
 mark the lines that need to be picked on rain start day. Lines that have rested 2 or more days need to be picked. 
 ## High level business requirements
-When customer reserves time, we need to know if there is crops available. 
+When [[customer reserves picking time]], we need to know if there is crops available. 
 we can suggest to customer possible picking times to reserve from. 
 we see parking space availability.
 We can show to customer where to pick from. 

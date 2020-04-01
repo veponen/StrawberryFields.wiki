@@ -28,7 +28,7 @@ We can show to customer where to pick from.
 We can record picked harvest when customer comes to pay for us. 
 we can see picking report. 
 
-### tehcnical requirements
+### technical requirements
 Customer data must be anonyme.
 ## organization
 Student groups or pairs doing development with some elementary courses related to programming. 
@@ -39,6 +39,7 @@ Test data generation
 * [[weather data generation]]. Group 1 responsibility
 * [[crops data generation]] group 3 responsibility
 * [[picking volume generation]] Group 2 responsibility
+* Parameters for test programs using json
 
 Per per day crops prediction. 
 * calculate total crops / lines. 
@@ -50,5 +51,6 @@ Data inflow
 * [[past harvesting data per row]] group 5 responsibility 
 * knowledge on partial harvesting, only part of row picked. 
 * weatherdata 
-
-Possibility to upload strawberry crop data of last season and get back estimation formula for next year. 
+   * Prediction data from FMI, group 2 responsibility (2nd grade level)
+   * Actualized weatherdata from FMI, group 3 responsibility (2nd grade level) 
+* Possibility to upload strawberry crop data of last season and get back estimation formula for next year. 

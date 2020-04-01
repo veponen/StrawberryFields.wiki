@@ -30,7 +30,7 @@ we can see picking report.
 
 ### technical requirements
 Customer data must be anonyme.
-[[Technical spesifications]]
+[[Technical specifications]]
 ## organization
 Student groups or pairs doing development with some elementary courses related to programming. 
 ## Product backlog (Planning software, feature list, requirements list, user story headlines.)

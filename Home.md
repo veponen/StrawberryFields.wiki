@@ -1,5 +1,14 @@
 Welcome to the StrawberryFields wiki!
 # Strawberry-Project
+
+We will assume for simplicity that we have: 
+* one hectare field, 100 m x 100 m. 
+* There are 100 lines, length of 100 m. 
+
+Coordinates for the weather information are
+* 64°17'12.0"N 27°37'19.7"E
+* 64.286670, 27.622125 
+
 ## Story of target
 Data analytics related to strawberry growing.
 We get actual weather data, crops potential and amount of picked berries per day. 

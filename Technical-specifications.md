@@ -3,15 +3,15 @@ These may be moved later to where code is. Currently we have only been learning 
 ## initial database tables list
 * WeatherActual: Table for realized weather data from external sources. 
 * WeatherPrediction: Table for predicted data if it is available. 
-* CropsRealized: Daily picked agregated data, for speedy planning
-* CropsEstimated: Estimated data for the whole field. 
+* CropsRealizedPerRow: Daily picked aggregated data per day per row. Collected from all the lines. picking days are 3 days apart.
+* CropsEstimatedPerRow: Estimated per day data for the row. First this is guessed, later it will be estimated per earlier realized crops. Maximum total sum of one hectare field is 5000 kg for the whole season. 
+This is rough prediction (Gaussian curve) of crops potential of a single row for the season. Used for both testing and for real life operations. For every row the crops is followed and future prediction is adjusted after every picking, regenerated. 2-3 day pause between picking days must be planned.
 * Field: Field identification data for dashboard
-* Rows: Straberry rows
+* Rows: Straberry rows, Row count for one hectare is 100. (plants in a row are 30 cm apart each other)
 * Customers: 
 * Orders: Customer ordered strawberry and fulfilled orders
 * RowsOfOrders: connecting orders to rows
 ### Testing and analytics database.
-* CropsPerRowPredicted: Rough prediction (Gaussian curve) of crops potential of a single row for the season. Used for both testing and for real life operations. For every row the crops is followed and future prediction is adjusted after every picking, regenerated. 2-3 day pause between picking days must be planned.
 * WeatherDataTest: weather data for testing purposes only
 * CustomerOrdersTest: generated customer orders. 
 ## Database tables with fields (columns)
@@ -26,9 +26,13 @@ These may be moved later to where code is. Currently we have only been learning 
   * maxTemp: Predicted maximum temperature Celsius
   * rain: millimeters of rain on prediction day
 * CropsRealizedPerRow
+  * RowId
   * date: Of the realized crops
   * KG: of the realized crops
 * CropsEstimatedPerRow
+  * predictionDate: date of prediction
+  * rowId
+  * predictedKG: This is calculated daily (every day) from current date to predicted end of season.
   * date: date of the estimate in future from current date.
   * KG: Estimated crops amount in of the future date.
 * Field
@@ -47,9 +51,4 @@ These may be moved later to where code is. Currently we have only been learning 
   * orderKG
   * DateOfActualPicking
   * realizedKG
-* CropsPerRowPredicted
-  * predictionDate: date of prediction
-  * predictedKG: This is calculated daily (every day) from current date to predicted end of season.
-* WeatherDataTest
-  
-* CustomerOrdersTest
+

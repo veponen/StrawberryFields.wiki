@@ -52,4 +52,4 @@ This is rough prediction (Gaussian curve) of crops potential of a single row for
   * DateOfActualPicking
   * realizedKG
 ## Crows foot diagram 
-
+[[images/crowfoot.PNG]]

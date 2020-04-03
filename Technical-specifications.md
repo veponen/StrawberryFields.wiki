@@ -21,6 +21,7 @@ This is rough prediction (Gaussian curve) of crops potential of a single row for
   * MaxTemp: Daily observed maximum Celsius. 
   * Rain: Millimeters of observed rain.
 * WeatherPrediction
+  * predictionDate: Date when this prediction record was created
   * date: Date of the predicted weather conditions
   * minTemp: Predicted minimum temperature Celsius
   * maxTemp: Predicted maximum temperature Celsius

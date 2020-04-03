@@ -52,4 +52,7 @@ This is rough prediction (Gaussian curve) of crops potential of a single row for
   * DateOfActualPicking
   * realizedKG
 ## Crows foot diagram 
-[[images/crowfoot.PNG]]
+general instructions on how to add image to wikipages: upload image first to "images" folder and do linking as can see in source text below. that way you can also preview your document with pictures locally in visual studio code. You can also be sure that the picture shows well when you uppload.
+
+![alt text](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/crowfoot.PNG "Logo Title Text 1")
+

@@ -45,18 +45,18 @@ Student groups or pairs doing development with some elementary courses related t
 ## Product backlog (Planning software, feature list, requirements list, user story headlines.)
 Making software possible to implement: more detailed features
 
-Test data generation 
+Test data generation (all these to folder \testDataGeneration)
 * [[weather data generation]]. Group 1 responsibility
 * [[crops data generation]] group 3 responsibility
 * [[picking volume generation]] Group 2 responsibility
 * Parameters for test programs using json
 
-Per per day crops prediction. 
+Per per day crops prediction (all these to folder \perDayCropsPrediction).  
 * calculate total crops / lines. 
 * Predicting given days crops: use the curve. 
 * predicting given days crops by calculating how much of the given day has been sold already.  
 
-Data inflow
+Data inflow (all these to folder \dataInflow)
 * [[Customers reservation data]] group 4 responsibility
 * [[past harvesting data per row]] group 5 responsibility 
 * knowledge on partial harvesting, only part of row picked. 
@@ -64,6 +64,8 @@ Data inflow
    * Prediction data from FMI, group 2 responsibility (2nd grade level)
    * Actualized weatherdata from FMI, group 3 responsibility (2nd grade level) 
 * Possibility to upload strawberry crop data of last season and get back estimation formula for next year. 
+
+unit tests in folder (\unittests)
 
 # Sprint backlog
 Sprint starting 8.4 ending 14.8. 
@@ -75,5 +77,6 @@ this scrum taks.
 Actualized weatherdata from SOME weather provider, group 3 responsibility   
 parameters for relevant scrum 1 parts of the project. json file, with jaql query language.   
 
-## Scrum 2 (group 2 4( Hien)
-group 4 hien prediction data openweathermap city wise predictions. saving to database. 
+## Scrum 2 (group 2 + 4)
+group 4 Hien prediction data openweathermap city wise predictions. saving to database. 
+

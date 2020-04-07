@@ -75,4 +75,5 @@ this scrum taks.
 Actualized weatherdata from SOME weather provider, group 3 responsibility   
 parameters for relevant scrum 1 parts of the project. json file, with jaql query language.   
 
-
+## Scrum 2 (group 2 4( Hien)
+group 4 hien prediction data openweathermap city wise predictions. saving to database. 

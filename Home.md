@@ -64,3 +64,15 @@ Data inflow
    * Prediction data from FMI, group 2 responsibility (2nd grade level)
    * Actualized weatherdata from FMI, group 3 responsibility (2nd grade level) 
 * Possibility to upload strawberry crop data of last season and get back estimation formula for next year. 
+
+# Sprint backlog
+Sprint starting 8.4 ending 14.8. 
+## Scrum 1 (groups 1, 3)
+finalizing following
+[[weather data generation]] group 1 
+[[crops data generation]] group 3 
+this scrum taks. 
+Actualized weatherdata from SOME weather provider, group 3 responsibility
+parameters for relevant scrum 1 parts of the project. json file, with jaql query language. 
+
+

@@ -74,8 +74,8 @@ finalizing following
 [[weather data generation]] group 1 
 [[crops data generation]] group 3 
 this scrum taks.    
-Actualized weatherdata from SOME weather provider, group 3 responsibility   
-parameters for relevant scrum 1 parts of the project. json file, with jaql query language.   
+Actualized weatherdata from SOME weather provider, group 3 responsibility     
+**group 1 (Tan, David, individual tasks from this area)** responsibility for 2'nd grade level: parameters for relevant scrum 1 parts of the project. json file, with jaql query language.   
 
 ## Scrum 2 (group 2 + 4)
 group 4 Hien prediction data openweathermap city wise predictions. saving to database. 

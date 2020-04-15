@@ -65,6 +65,11 @@ Data inflow (all these to folder \dataInflow)
    * Actualized weatherdata from FMI, group 3 responsibility (2nd grade level) 
 * Possibility to upload strawberry crop data of last season and get back estimation formula for next year. 
 
+Farming automation ( many possibilities for data analytics, all these to folder \farmingOperations)     
+* Irrigation volume prediction (volume depends on weather information, wind, heat, sunshine...)
+* Fertilization with irrigation (the concentration depends on irrigation volume)
+* Plant protection (depends on pest, disease, weather actual, weather predicted, crops season start, observations)
+
 unit tests in folder (\unittests)
 
 # Sprint backlog

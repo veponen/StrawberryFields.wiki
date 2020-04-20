@@ -53,9 +53,9 @@ Test data generation (all these to folder \testDataGeneration)
 * Parameters for test programs using json
 
 Per per day crops prediction (all these to folder \perDayCropsPrediction).  
-* calculate total crops / lines. 
-* Predicting given days crops: use the curve. 
-* predicting given days crops by calculating how much of the given day has been sold already.  
+* calculate total crops potential / lines. 
+* **Predicting given days crops: use the curve.** 
+* **predicting given days crops by calculating how much of the given day has been sold already.**  
 
 Data inflow (all these to folder \dataInflow)
 * [[Customers reservation data]] group 4 responsibility
@@ -67,9 +67,9 @@ Data inflow (all these to folder \dataInflow)
 * Possibility to upload strawberry crop data of last season and get back estimation formula for next year. 
 
 Farming automation ( many possibilities for data analytics, all these to folder \farmingOperations)     
-* Irrigation volume prediction (volume depends on weather information, wind, heat, sunshine...)
-* Fertilization with irrigation (the concentration depends on irrigation volume)
-* Plant protection (depends on pest, disease, weather actual, weather predicted, crops season start, observations)
+* **Irrigation volume prediction** (volume depends on weather information, wind, heat, sunshine...)
+* **Fertilization with irrigation** (the concentration depends on irrigation volume)
+* **Plant protection** (depends on pest, disease, weather actual, weather predicted, crops season start, observations)
 
 unit tests in folder (\unittests)
 

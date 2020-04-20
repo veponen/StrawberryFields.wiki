@@ -1,0 +1,20 @@
+# Tasks updated 20.4.2020 for active attendant
+Those who want to do related tasks can ask a task
+
+Per per day crops prediction (all these to folder \perDayCropsPrediction).
+    calculate total crops / lines. **Andreas Zohios**
+    Predicting given days crops: use the curve. **Augusts Kamerovskis**
+    predicting given days crops by calculating how much of the given day has been sold already.**Duong Tan**
+
+Farming automation ( many possibilities for data analytics, all these to folder \farmingOperations)
+    Irrigation volume prediction (volume depends on weather information, wind, heat, sunshine...) **Hien Bui**
+    Fertilization with irrigation (the concentration depends on irrigation volume) **Hocine Graichi**
+    Plant protection (depends on pest, disease, weather actual, weather predicted, crops season start, observations)
+
+## General details
+Every task must have 
+1. Use case diagram
+2. Class diagram
+3. Sequence diagram, optional 
+4. Actual Code
+5. Unit Testing

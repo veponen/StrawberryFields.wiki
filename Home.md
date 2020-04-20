@@ -41,7 +41,8 @@ we can see picking report.
 Customer data must be anonyme.
 [[Technical specifications]]
 ## organization
-Student groups or pairs doing development with some elementary courses related to programming. 
+Student groups or pairs or individual students doing development with some elementary courses related to programming. 
+
 ## Product backlog (Planning software, feature list, requirements list, user story headlines.)
 Making software possible to implement: more detailed features
 

@@ -9,7 +9,7 @@ Per per day crops prediction (all these to folder \perDayCropsPrediction).
 Farming automation ( many possibilities for data analytics, all these to folder \farmingOperations)
 *    Irrigation volume prediction (volume depends on weather information, wind, heat, sunshine...) **Hien Bui**
 *    [[Fertilization]] with irrigation (the concentration depends on irrigation volume) **Hocine Graichi**
-*    Plant protection (depends on pest, disease, weather actual, weather predicted, crops season start, observations)
+*    Plant protection (depends on pest, disease, weather actual, weather predicted, crops season start, observations) **Cristian**
 
 ## General details
 Every task must have 

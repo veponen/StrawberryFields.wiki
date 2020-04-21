@@ -9,6 +9,7 @@ predicting given days crops excluding sold by calculating how much of the given 
 * if needed we can get the total realized crops until current date.
 * We are also getting as parameter the date, of which the crops must be predicted, the prediction date. 
 * We match current days crops amount to the selected equation, we select the closest day. (I suggest use running day number when generating)
+* we read from database orders the ordered amount of strawberries. This should be done in a separate function we can mock in unitest
 * Then we check prediction dates crops estimation and will give it back as a return value. 
 
 Think about what data is needed more for prediction if any. 

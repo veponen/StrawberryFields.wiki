@@ -1,0 +1,9 @@
+Here we are mostly worried about coming weather, since it affects both possibility to apply plant protection operations and the possibility of disease or pest appearing. Of course also past weather affects to disease or pest appearing. 
+If lot of rain and relatively warm, then plant diseases like mold may appear. 
+If the weather is warm and dry, pests will appear.
+[Thermal sum](https://en.wikipedia.org/wiki/Accumulated_thermal_unit) is defining factor. When thermal sum hits some value, after that some disease or pest can appear. 
+For testing purposes, create imaginary pests and diseases having features (attributes) related to weather and causing appearance. For diseases, past rain is affecting to appearance. 
+
+For example you might have an "imaginary disease number four" if weather has been 5 days rainy, and coming weather is also rainy, and that disease would have triggering thermal sum or 150 and that would also be filled in following 3'rd day for example, then you could fire alarm that "imaginary disease number four is gonna happen 3 day from now...". Or something like that. 
+
+About plant protection operations: if really windy and if raining, then spraying can not be done. Also, because any living thing is developing by thermal sum, also plant protection operations are depending on thermal sum. 

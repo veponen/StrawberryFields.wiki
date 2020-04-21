@@ -10,6 +10,7 @@ Farming automation ( many possibilities for data analytics, all these to folder 
 *    [[Irrigation volume prediction]] (volume depends on weather information, wind, heat, sunshine...) **Hien Bui**
 *    [[Fertilization]] with irrigation (the concentration depends on irrigation volume) **Hocine Graichi**
 *    [[Plant protection]] (depends on pest, disease, weather actual, weather predicted, crops season start, observations) **Cristian**
+*    **Predicting next picking day for a line**
 
 ## General details
 Every task must have 

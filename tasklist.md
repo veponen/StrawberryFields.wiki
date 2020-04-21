@@ -2,9 +2,9 @@
 Those who want to do related tasks can ask a task
 
 Per per day crops prediction (all these to folder \perDayCropsPrediction).
-*   calculate total crops / lines. **Andreas Zohios**
-*   Predicting given days crops: use the curve. **Augusts Kamerovskis**
-*   predicting given days crops by calculating how much of the given day has been sold already.**Duong Tan**
+*   calculate [[total crops potential]] / lines. **Andreas Zohios**
+*   Predicting [[given days crops]]: use the curve. **Augusts Kamerovskis**
+*   predicting [[given days crops excluding sold]] by calculating how much of the given day has been sold already.**Duong Tan**
 
 Farming automation ( many possibilities for data analytics, all these to folder \farmingOperations)
 *    Irrigation volume prediction (volume depends on weather information, wind, heat, sunshine...) **Hien Bui**

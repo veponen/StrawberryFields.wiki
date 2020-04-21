@@ -56,6 +56,7 @@ Per per day crops prediction (all these to folder \perDayCropsPrediction).
 * calculate total crops potential / lines. 
 * **Predicting given days crops: use the curve.** 
 * **predicting given days crops by calculating how much of the given day has been sold already.**  
+* **Predicting next picking day for a line**
 
 Data inflow (all these to folder \dataInflow)
 * [[Customers reservation data]] group 4 responsibility

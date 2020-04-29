@@ -1,5 +1,6 @@
-# Tasks updated 20.4.2020 for active attendant
-Those who want to do related tasks can ask a task
+# Tasks updated 20.4.2020 for active attendant of **Programming 2**
+Those who want to do related tasks can ask a task.     
+To clarify even more: these tasks are for **Programming 2**. Other tasks in other parts of this wiki were for **Databases 2**
 
 Per per day crops prediction (all these to folder \perDayCropsPrediction).
 *   calculate [[total crops potential]] / lines. **Andreas Zohios**

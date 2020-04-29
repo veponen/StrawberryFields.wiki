@@ -13,3 +13,28 @@ predicting given days crops excluding sold by calculating how much of the given 
 * Then we check prediction dates crops estimation and will give it back as a return value. 
 
 Think about what data is needed more for prediction if any. 
+
+# Pseudocode 
+```
+FUNCTION daysCropsExcludingSold(futureDate, selectedEquation )
+   calculateGivenDaysCrops(futureDate, selectedEquation)
+   read and sum up from database table Orders.orderKG how much has been sold for the given day
+END FUNCTION
+
+FUNCTION calculateGivenDaysCrops(futureDate, selectedEquation)
+  IF selectedEquation == bellcurve
+    calculateCropsWithBellCurve()
+  ELSE 
+    calculateCropsWithSquareEguation()
+  END IF
+  RETURN cropsKG
+END FUNCTION
+
+FUNCTION calculateCropsWithBellCurve(futureDate)
+
+END FUNCTION
+
+FUNCTION calculateCropsWithSquareEguation(futureDate)
+
+END FUNCTION
+```

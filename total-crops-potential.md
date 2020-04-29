@@ -1,5 +1,5 @@
 1. Here we predict crops potential for rest of the season. 
-1. As an input we must have realized crops to given day (current date), day by day. For simplicity we will use test data generation functions with bell curve as before.
+1. As an input we will have realized crops of given day (current date). For simplicity we will use test data generation functions with bell curve as before.
 1. Inside our crops estimation function we must have an equation we use for crops prediction: a bell curve again, but different than the one used in test data generation. 
 1. inside function we match the current days realized crops of the given day to the curve. 
 1. We will generate rest of the crops from that date onward as "predicted daily crops" 
@@ -7,3 +7,27 @@
 
 To be specified: consider 3 day resting period of the row. 
 Helpful thinking pattern: think a row as a very small field
+
+# PSEUDOCODE 
+```
+FUNCTION PredictedCropsPotential(currentDays, currentDaysKG)
+  FOR currentBellCurveDay is not at bellcurves endOfTheSeason
+     bellCurveCrops = calculate next belcurve day crops
+     IF we are in the middle of the season 
+        IF currentDaysKG < calculatedKG
+	   phaseOfSeasonDay = currentBellCurveDay 
+        ENDIF
+     ELSE we are in the beginning of the season
+        IF currentDaysKG > calculatedKG
+	   phaseOfSeasonDay = currentBellCurveDay 
+	ENDIF
+   END FOR
+      calculateRestOfTheCrops(phaseOfSeasonDay)
+END FUNCTION
+
+# calculate rest of the season crops starting from phaseOfSeasonDay
+FUNCTION calculateRestOfTheCrops(phaseOfSeasonDay)
+   
+
+END FUNCTION
+```

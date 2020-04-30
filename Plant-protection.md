@@ -7,3 +7,30 @@ For testing purposes, create imaginary pests and diseases having features (attri
 For example you might have an "imaginary disease number four" if weather has been 5 days rainy, and coming weather is also rainy, and that disease would have triggering thermal sum or 150 and that would also be filled in following 3'rd day for example, then you could fire alarm that "imaginary disease number four is gonna happen 3 day from now...". Or something like that. 
 
 About plant protection operations: if really windy and if raining, then spraying can not be done. Also, because any living thing is developing by thermal sum, also plant protection operations are depending on thermal sum. 
+
+in case some parameter is needed that is constant, then assume you have module fieldConfigrations from which you can retrieve that setting. 
+
+```
+FUNCTION plantProtectionPrediction()
+   actualWeatherPast5Days = check past 5 days of weather
+   predictedWeatherListFor5Days = get weather prediction for next 5 day
+   currentThermalSum = get current thermal sum
+   predictedPestAppearances = predictPestAppearance(currentThermalSum)
+   predictDiseaseAppearance = predictDiseaseAppearance(currentThermalSum, pastRainPerDay)
+   listOfProtectionDaysPossible = predictPossiblePlantProtectionDays(weatherListFor5Days)
+   Delete previous predictions from database
+   add new predictions to database
+END FUNCTION
+
+FUNCTION predictPestAppearance(currentThermalSum)
+   
+END FUNCTION
+
+FUNCTION predictDiseaseAppearance(currentThermalSum, pastRainPerDay)
+   
+END FUNCTION
+
+FUNCTION predictPossiblePlantProtectionDays(weatherListFor5Days)
+
+END FUNCTION 
+```

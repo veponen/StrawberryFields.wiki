@@ -11,3 +11,12 @@
 * Irrigation run count need to be asked from fieldSettings subsystem (currently not implemented)
 * system will give daily irrigation prediction for next 5 days: FUNCTION irrigationPrediction5Days
 * most of the parameters are asked from the fieldSettings subsystem (currently not implemented)
+## Pseudo code
+`CLASS Irrigation:
+
+    FUNCTION __init__ (self):
+
+        wind information = float(input('Enter wind speed (m/s): '))
+
+        uv information = float(input('Enter wind speed (m/s): '))
+        `

@@ -1,3 +1,4 @@
+This functionality is meant for following situation: farmer gets a call. Customer wants to order for example 10 kg for some future date, like next Sunday 5 days from now. Farmer needs to know if there is still free predicted crops to sell. 
 predicting given days crops excluding sold by calculating how much of the given day has been sold already.
 * Here we are calculating crops of some future date excluding what has been sold at that date
 * We must have an equation to calculate crops, 30 days time span. 
@@ -13,6 +14,7 @@ predicting given days crops excluding sold by calculating how much of the given 
 * Then we check prediction dates crops estimation and will give it back as a return value. 
 
 Think about what data is needed more for prediction if any. 
+In case there are more parameters needed from outside, assume that there is fieldSettings-subsystem, you can get those.
 
 # Pseudocode 
 ```
@@ -34,7 +36,36 @@ FUNCTION calculateCropsWithBellCurve(futureDate)
 
 END FUNCTION
 
-FUNCTION calculateCropsWithSquareEguation(futureDate)
+FUNCTION calculateCropsWithSquareEquation(futureDate)
+   seasonStartDate = get season start from fieldSettings
+   maximumCropsKG = get season start from fieldSettings
+   # calculate in which part of the season the futureDate is
+   seasonDay = futureDate - seasonStartDate
+   IF futureDate is in first part of the equation
+      # calculate crops with first part equation
+      firstPartEquation(maximumCropsKG,seasonStartDate,futureDate)
+   IF futureDate is in second part of the equation
+      calculate crops with first part equation
+   IF futureDate is in third part of the equation
+      calculate crops with first part equation
+END FUNCTION
+
+FUNCTION firstPartEquation(maximumCropsKG,seasonStartDate,futureDate)
+   threeEquationPoints[3] = fieldSettings.getEquationPoints() # for example [9,11,20] mocked function in unittests
+   #equation starts from 0 and ends to threeEquationPoints[0]
+   #equation is a line. start and end points above. at start point value is 0 at endpoint value is maximumCropsKG
+   convert futureDate to scale starting from running number 1 using seasonStartDate
+   cropsPredicted = 
+END FUNCTION
+
+FUNCTION secondPartEquation(maximumCropsKG,seasonStartDate)
+   #equation starts from threeEquationPoints[0] and ends to threeEquationPoints[1]
+   
+END FUNCTION
+
+FUNCTION thirdPartEquation(maximumCropsKG,seasonStartDate)
+   #equation starts from threeEquationPoints[1] and ends to threeEquationPoints[2]
 
 END FUNCTION
+
 ```

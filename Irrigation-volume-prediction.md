@@ -13,6 +13,8 @@
 * most of the parameters are asked from the fieldSettings subsystem (currently not implemented)
 ## Pseudo code
 ```
-FUNCTION irrigationPrediction5Days(self):
-   wind information = float(input('Enter wind speed (m/s): '))
-   uv information = float(input('Enter wind speed (m/s): '))
+FUNCTION irrigationPrediction5Days(temperature, rain, wind, uvi)
+    IF temperature > 8 AND wind > 3 AND uvi > 1.5 AND rain == 0
+        RETURN 'more water needed'
+    ELIF rain > 0
+        RETURN 'less water needed'

@@ -16,6 +16,7 @@ Farming automation ( many possibilities for data analytics, all these to folder 
 ## General details
 Every task must have 
 1. Use case diagram
+2. Pseudo code document
 2. Class diagram
 3. Sequence diagram, optional 
 4. Actual Code

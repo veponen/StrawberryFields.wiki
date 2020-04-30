@@ -8,7 +8,7 @@ For example you might have an "imaginary disease number four" if weather has bee
 
 About plant protection operations: if really windy and if raining, then spraying can not be done. Also, because any living thing is developing by thermal sum, also plant protection operations are depending on thermal sum. 
 
-in case some parameter is needed that is constant, then assume you have module fieldConfigrations from which you can retrieve that setting. 
+In case there are more parameters needed from outside, assume that there is fieldSettings-subsystem, you can get those. 
 
 ```
 FUNCTION plantProtectionPrediction()

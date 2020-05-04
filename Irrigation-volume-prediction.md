@@ -11,14 +11,6 @@
 * Irrigation run count need to be asked from fieldSettings subsystem (currently not implemented)
 * system will give daily irrigation prediction for next 5 days: FUNCTION irrigationPrediction5Days
 * most of the parameters are asked from the fieldSettings subsystem (currently not implemented)
-## Pseudo code
-```
-FUNCTION irrigationPrediction5Days(temperature, rain, wind, uvi)
-    IF temperature > 8 AND wind > 3 AND uvi > 1.5 AND rain == 0
-        RETURN 'more water needed'
-    ELIF rain > 0
-        RETURN 'less water needed'
-```
 ## INITIAL PSEUDO
 ```
 FUNCTION irrigationPrediction5Days

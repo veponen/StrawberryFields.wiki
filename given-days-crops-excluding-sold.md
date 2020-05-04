@@ -70,3 +70,4 @@ END FUNCTION
 
 ```
 ![alt text](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/Use_Case_Diagram.png "Logo Title Text 1")
+![alt text](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/Class_Diagram.png "Logo Title Text 1")

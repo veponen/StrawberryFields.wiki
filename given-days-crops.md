@@ -14,6 +14,7 @@ USE CASE: Farmer is getting a call. Customer is reserving picking time in future
 ````
 # Purpose of this is to fit the estimation bell curve to the real life situation as well as is possible. 
 FUNCTION givenDaysCropsForCustomer(seasonStart, currentCropsKG, currentDate, customerOrderDate, maximumPossibleCropsKG)
+ #all the dates I separate in day and month variables, fore ease of use
    seasonPhase = calculate what is the date (phase) of the season using currentCropsKG and seasonStart. 
    # find the place in the curve where the current crops kg fits, two possible places, in the start and in the end
    # actual start date gives us the "anchor" position.   

@@ -1,4 +1,4 @@
-USE CASE: Farmer is getting a call. Customer is reserving picking time in future. Farmer needs to know what is the predicted crops of that future date customer is trying to reserve picking time to. Farmer knows roughly where we are in the season, are in the middle.  
+USE CASE: Farmer is getting a call. Customer is reserving picking time in future. Farmer needs to know what is the predicted crops of that future date customer is trying to reserve picking time to. Farmer knows roughly where we are in the season, are we in start of the season, in the middle or at the end part of the season. 
 
 * Here we are calculating crops of some future date.
 * We must have an equation to calculate crops, bell curve can be used as before, about 1 month time span, given as a parameter.
@@ -12,6 +12,9 @@ USE CASE: Farmer is getting a call. Customer is reserving picking time in future
 
 # Pseudo
 ````
+ALTERNATIVE FUNCTION givenDaysCropsForCustomerWithoutCheckingSeason(seasonStartDate, maximumPossibleCropsKG)
+ALTERNATIVE FUNCTION givenDaysCropsForCustomer(currentCropsKG, currentDate, customerOrderDate, maximumPossibleCropsKG)
+order is made today (currentDate) for some future date (customerOrderDate) we know how much of strawberries was collected yesterday. By that we know in which phase of the season we are. 
 # Purpose of this is to fit the estimation bell curve to the real life situation as well as is possible. 
 FUNCTION givenDaysCropsForCustomer(seasonStart, currentCropsKG, currentDate, customerOrderDate, maximumPossibleCropsKG)
  #all the dates I separate in day and month variables, fore ease of use

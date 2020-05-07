@@ -31,3 +31,11 @@ FUNCTION calculateRestOfTheCrops(phaseOfSeasonDay)
 
 END FUNCTION
 ```
+## Use case diagram
+![Use Case Diagram here](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/ucase_.PNG "Logo Title Text 1")
+
+## Class diagram
+![Class diagram here](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/class_.PNG "Logo Title Text 1")
+
+## Sequence diagram, optional
+![Sequence diagram](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/sequence_.PNG "Logo Title Text 1")

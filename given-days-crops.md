@@ -36,7 +36,7 @@ FUNCTION givenDaysCropsForCustomer(seasonStart, currentCropsKG, currentDate, cus
 ![Use Case Diagram here](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/UseCaseAK.png "Logo Title Text 1")
 
 ## Class diagram
-![Class diagram here](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/ClassDiagram AK.png "Logo Title Text 1")
+![Class diagram here](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/ClassDiagramAK.png "Logo Title Text 1")
 
 ## Sequence diagram, optional
 ![Sequence diagram](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/sequence_.PNG "Logo Title Text 1")

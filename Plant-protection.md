@@ -34,3 +34,13 @@ FUNCTION predictPossiblePlantProtectionDays(weatherListFor5Days)
 
 END FUNCTION 
 ```
+
+Edit the links below, change picture name to what you have uploaded to wiki images folder. Best to clone wiki locally and push up to master. Clone wiki to separate directory, not under your code repository. After done, you can remove this instruction text.
+## Use case diagram
+![Use Case Diagram here](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/ucase_.PNG "Logo Title Text 1")
+
+## Class diagram
+![Class diagram here](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/class_.PNG "Logo Title Text 1")
+
+## Sequence diagram, optional
+![Sequence diagram](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/sequence_.PNG "Logo Title Text 1")

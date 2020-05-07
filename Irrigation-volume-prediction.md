@@ -11,40 +11,7 @@
 * Irrigation run count need to be asked from fieldSettings subsystem (currently not implemented)
 * system will give daily irrigation prediction for next 5 days: FUNCTION irrigationPrediction5Days
 * most of the parameters are asked from the fieldSettings subsystem (currently not implemented)
-## INITIAL PSEUDO
-```
-FUNCTION irrigationPrediction5Days
-   get weather prediction for next 5 days
-   baseVolumeOfIrrigation = get base volume of irrigation from fieldSettings 
-   irrigationRunCount = fieldSettings.getIrrigationRunCount
-   FOR every weather prediction day
-      tempCoefficient = getTempCoefficient(minTemp,maxTemp) 
-      rain, 
-      wind 
-      sun
-      croppingSeason()
-      fieldSoilType()
-      totalIrrigationVolume = baseVolumeOfIrrigation multiplied with all the coefficients
-      irrigationPerRun = totalIrrigationVolume / irrigationRunCount 
-   END FOR
-END FUNCTION
-
-FUNCTION fieldSettings.getTempCoefficient(mintemp, maxtemp)
-   avgTemp = (mintemp+maxtemp)/2
-   x = avgTemp
-   y = 2 * x
-END FUNCTION
-
-FUNCTION
-END FUNCTION
-
-FUNCTION
-END FUNCTION
-
-FUNCTION
-END FUNCTION
-```
-
+# Pseudo Code
 ```
 CLASS WeatherCollectedData
    url1 = 'https://api.openweathermap.org/data/2.5/onecall?lat=64.286670&lon=27.622125&units=metric&appid=e25afeccd6e22a2e996bed2809e43452'
@@ -90,3 +57,28 @@ CLASS WeatherCollectedData
       END FOR
       RETURN humid_wind_info
    END FUNCTION
+END CLASS
+
+CLASS FinalWeatherData(WeatherCollectedData)
+   FUNCTION finalizeData
+      weather_info_array initial array has 7 columns with first row is [0,0,0,0,0,0,0]
+      temp_rain_uv = load_and_read_from_API_1()
+      humid_wind = load_and_read_from_API_2()
+      FOR load1, load2 in (temp_rain_uv and humid_wind)
+         sunset_time=fieldSetting.unix_to_UTC_time(load1['sunset'])
+         sunrise_time=fieldSetting.unix_to_UTC_time(load1['sunrise'])
+         amount_time_light_in_seccond=(sunset_time-sunrise_time).seconds 
+         maxTemp = fieldSetting.CelciusToFahrenheit(load1['temp_max'])
+         minTemp = fieldSetting.CelciusToFahrenheit(load1['temp_min'])
+         min_humid = load2['min_humid'] # humidity percetage
+         solarGrad = fieldSetting.UviToSolarGrad(load1['uvi_index'],amount_time_light_in_seccond)
+         rain=fieldSetting.MilimetToInch(load1['rain_info'])
+         wind_3AM=fieldSetting.ms_To_mph(load2['wind_3AM'])
+         wind_3PM=fieldSetting.ms_To_mph(load2['wind_3PM'])
+         
+         VSTACK all information inside For loop into weather_info_array parameter
+      END FOR
+      RETURN weather_info_array from the second row, because the first row just meaningless [0,0,0,0,0,0,0]
+   END FUNCTION
+END CLASS
+```

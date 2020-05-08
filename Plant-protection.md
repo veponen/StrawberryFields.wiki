@@ -11,28 +11,57 @@ About plant protection operations: if really windy and if raining, then spraying
 In case there are more parameters needed from outside, assume that there is fieldSettings-subsystem, you can get those. 
 
 ```
-FUNCTION plantProtectionPrediction()
-   actualWeatherPast5Days = check past 5 days of weather
-   predictedWeatherListFor5Days = get weather prediction for next 5 day
-   currentThermalSum = get current thermal sum
-   predictedPestAppearances = predictPestAppearance(currentThermalSum)
-   predictDiseaseAppearance = predictDiseaseAppearance(currentThermalSum, pastRainPerDay)
-   listOfProtectionDaysPossible = predictPossiblePlantProtectionDays(weatherListFor5Days)
-   Delete previous predictions from database
-   add new predictions to database
+class PlantProtection()
+
+ city = input city
+ humidity = 55
+
+FUNCTION actualWeather()
+ frequency=24
+ api_key = '4a6f862204ea4ff4962120500200405'
+ hist_weather_data = retrieve_hist_data(api_key,location_list,start_date,end_date,frequency,location_label = 
+ False,export_csv = True,store_df = True)
 END FUNCTION
 
+
+FUNCTION SumRainPerDay()
+ make sum of Rain Per Day from actualWeather()
+END FUNCTION
+
+
 FUNCTION predictPestAppearance(currentThermalSum)
+  if SumRainPerDay() < 50:
+     return 1
+  elif SumRainPerDay() >=50 and SumRainPerDay() <=80:
+     return 2
+  elif SumRainPerDay() >80:
+     return 3
    
 END FUNCTION
 
 FUNCTION predictDiseaseAppearance(currentThermalSum, pastRainPerDay)
-   
+   risk = PlantProtection.predictedPestAppearances()
+   TermalSum = PlantProtection.currentThermalSum()
+   make if and return low/medium/high posibility to appear a disease
 END FUNCTION
 
-FUNCTION predictPossiblePlantProtectionDays(weatherListFor5Days)
 
+FUNCTION listOfProtectionDaysPossible()
+ humidity = 77
+ CloudCover = 50
+ if  row[humidity] <= humidity and row[CloudCover] <= CloudCover
+  print List of protection days possible row[date]
 END FUNCTION 
+
+actualWeatherPast5Days = check past 5 days of weather
+predictedWeatherListFor5Days = get weather prediction for next 5 day
+currentThermalSum = get current thermal sum
+predictedPestAppearances = predictPestAppearance(currentThermalSum)
+predictDiseaseAppearance = predictDiseaseAppearance(currentThermalSum, pastRainPerDay)
+listOfProtectionDaysPossible = predictPossiblePlantProtectionDays(weatherListFor5Days)
+   add new predictions to database
+END FUNCTION
+
 ```
 
 

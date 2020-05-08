@@ -12,25 +12,12 @@ USE CASE: Farmer is getting a call. Customer is reserving picking time in future
 
 # Pseudo
 ````
-ALTERNATIVE FUNCTION givenDaysCropsForCustomerWithoutCheckingSeason(seasonStartDate, maximumPossibleCropsKG)
-ALTERNATIVE FUNCTION givenDaysCropsForCustomer(currentCropsKG, currentDate, customerOrderDate, maximumPossibleCropsKG)
-order is made today (currentDate) for some future date (customerOrderDate) we know how much of strawberries was collected yesterday. By that we know in which phase of the season we are. 
-# Purpose of this is to fit the estimation bell curve to the real life situation as well as is possible. 
-FUNCTION givenDaysCropsForCustomer(seasonStart, currentCropsKG, currentDate, customerOrderDate, maximumPossibleCropsKG)
- #all the dates I separate in day and month variables, fore ease of use
-   seasonPhase = calculate what is the date (phase) of the season using currentCropsKG and seasonStart. 
-   # find the place in the curve where the current crops kg fits, two possible places, in the start and in the end
-   # actual start date gives us the "anchor" position.   
-   IF (currentDate - actualStartDate) <= 15 THEN
-     seasonPhase = we are in the start part of the season
-   ELSE
-     seasonPhase = we are in the end part of the season
-   howManyDaysToOrder = orderDate - currentDate
-   IF seasonPhase  == startSeason THEN
-     we calculate cropsKG of orderDate starting from the first half of the curve
-   IF seasonPhase == endSeason THEN
-     we calculate cropsKG of orderDate starting from the SECOND half of the curve
-````
+ALTERNATIVE FUNCTION givenDaysCropsForCustomerWithoutCheckingSeason(seasonStartDate, maximumPossibleCropsKG, CustomerOrderDate)
+Since we assume a perfect Triangular progression of the crop yield across the season, we calculate the daily change/increment of it by dividing the MaxPossibleCropsKG by 15.
+We use a loop to count how many days into the season the order is, and whether or not the ordered day is actually within the season.
+We then use That number to calculate how many strawberries the client would be able to get that day
+IF it is the First half of the season, a.k.a days 1-15, the calculation is Daycount*Increment
+IF it is the second half of the season, a.k.a. days 16-30, the calculation is increment *(-((daycount-15)-15))
 
 ## Use case diagram
 ![Use Case Diagram here](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/UseCaseAK.png "Logo Title Text 1")

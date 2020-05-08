@@ -85,7 +85,7 @@ END CLASS
 
 Edit the links below, change picture name to what you have uploaded to wiki images folder. Best to clone wiki locally and push up to master. Clone wiki to separate directory, not under your code repository. After done, you can remove this instruction text.
 ## Use case diagram
-![Use Case Diagram here](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/irrigation_use_case_diagram.PNG "Logo Title Text 1")
+![Use Case Diagram here](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/irrigation_use_case_diagram.png "Logo Title Text 1")
 
 ## Class diagram
 ![Class diagram here](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/Class_diagram.jpg "Logo Title Text 1")

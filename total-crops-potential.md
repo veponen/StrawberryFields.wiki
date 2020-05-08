@@ -40,4 +40,4 @@ Edit the links below, change picture name to what you have uploaded to wiki imag
 ![Class diagram here](![](![Case](https://user-images.githubusercontent.com/62008955/81385228-a95fe500-911b-11ea-9bb8-0213f8f790c7.PNG)) "Logo Title Text 1")
 
 ## Sequence diagram, optional
-![Sequence diagram](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/sequence_.PNG "Logo Title Text 1")
+![Sequence diagram](![Case](https://user-images.githubusercontent.com/62008955/81385228-a95fe500-911b-11ea-9bb8-0213f8f790c7.PNG) "Logo Title Text 1")

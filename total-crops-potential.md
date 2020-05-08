@@ -37,8 +37,9 @@ Edit the links below, change picture name to what you have uploaded to wiki imag
 "Logo Title Text 1")
 
 ## Class diagram
-![Class diagram here](![Case](https://github.com/veponen/StrawberryFields/issues/18#issue-614581280)
-"")
+![Use Case Diagram here](![Case](https://user-images.githubusercontent.com/62008955/81385228-a95fe500-911b-11ea-9bb8-0213f8f790c7.PNG)
+)
+"Logo Title Text 1")
 
 ## Sequence diagram, optional
 ![Sequence diagam]"Logo Title Text 1")

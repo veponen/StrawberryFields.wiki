@@ -33,10 +33,11 @@ END FUNCTION
 ```
 Edit the links below, change picture name to what you have uploaded to wiki images folder. Best to clone wiki locally and push up to master. Clone wiki to separate directory, not under your code repository. After done, you can remove this instruction text.
 ## Use case diagram
-![Use Case Diagram here](https://github.com/veponen/StrawberryFields/issues/19#issue-614582123 "Logo Title Text 1")
+![Use Case Diagram here](![Use case](https://user-images.githubusercontent.com/62008955/81385354-e330eb80-911b-11ea-9e1c-d4210bf9c377.PNG)
+"Logo Title Text 1")
 
 ## Class diagram
-![Class diagram here](![](https://github.com/veponen/StrawberryFields/issues/18#issue-614581280) "Logo Title Text 1")
+![Class diagram here](![](![Case](https://user-images.githubusercontent.com/62008955/81385228-a95fe500-911b-11ea-9bb8-0213f8f790c7.PNG)) "Logo Title Text 1")
 
 ## Sequence diagram, optional
 ![Sequence diagram](https://raw.githubusercontent.com/wiki/veponen/StrawberryFields/images/sequence_.PNG "Logo Title Text 1")
